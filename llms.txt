@@ -1,0 +1,18 @@
+# Gewerbe Tarifrechner
+
+> Was kostet deine Gewerbeversicherung? Hier siehst du, welche Angaben den Beitrag bestimmen und wie Vergleich, Angebot und Antrag ablaufen.
+
+Betreiber: ENV Versicherungsmakler UG (haftungsbeschränkt), Sebastian Steinhuber, Berlin, § 34d Abs. 1 GewO.
+
+## Inhalt
+- [Startseite](https://gewerbe-tarifrechner.de/): Welche Gewerbeversicherung brauche ich?
+
+## Ratgeber
+- [IT-Haftpflicht](https://gewerbe-tarifrechner.de/it-haftpflicht-berechnen/): IT-Haftpflicht: Jahresbeiträge von vier Tarifen je Umsatz und Versicherungssumme, mit Tarifstand und Annahmen
+- [Betriebshaftpflicht](https://gewerbe-tarifrechner.de/betriebshaftpflicht-berechnen/): Betriebshaftpflicht: Beitragsbeispiele von Shops by Hiscox und Fotografen by Hiscox mit Tarifstand, Rechenweg und Berechnungsgrundlagen aus den Bedingungen
+- [Berufshaftpflicht](https://gewerbe-tarifrechner.de/berufshaftpflicht-berechnen/): Berufshaftpflicht: Beitragsbeispiele von Consult by Hiscox mit Tarifstand und Rechenweg, Pflicht und Mindestsummen nach BRAO, DVStB, WPO, VersVermV und MaBV
+- [D&O](https://gewerbe-tarifrechner.de/d-o-versicherung-berechnen/): D&O-Versicherung: Beitragsbeispiele von D&O by Hiscox und Start-Up D&O by Hiscox je Versicherungssumme mit Tarifstand, Antragsfragen und Selbstbehalt nach § 93 AktG
+- [Kosten](https://gewerbe-tarifrechner.de/gewerbeversicherung-kosten/): Gewerbeversicherung Kosten: je Sparte ein Beitragsbeispiel mit Tarifstand (Betriebshaftpflicht, Berufshaftpflicht, D&O, IT-Haftpflicht), Versicherungsteuer, Paketbeispiel
+
+## Über diese Seite
+- [Makler](https://gewerbe-tarifrechner.de/makler/): Sebastian Steinhuber, Versicherungsmakler nach § 34d Abs. 1 GewO, Berlin
